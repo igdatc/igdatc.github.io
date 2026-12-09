@@ -13,13 +13,13 @@ The programming committee organizes events, coordinates volunteers, and manages 
 
 <h2>Current Members</h2>
 <ul>
-  <li>Sam Baeseman (2024-, Secretary)</li>
-  <li>Deanna Greyoak (2024-, Treasurer)</li>
-  <li>Trenton Greyoak (2023-)</li>
-  <li>Beth Korth (2019-, Chair 2021-)</li>
-  <li>Mark LaCroix (2019-, Vice-chair 2024-)</li>
-  <li>Joanna May (2025-)</li>
-  <li>Erik Onarheim (2025-)</li>
+  <li>Sam Baeseman (2024-, Secretary) – <a href="mailto:sambaeseman@gmail.com">sambaeseman@gmail.com</a></li>
+  <li>Trenton Greyoak (2023-) – <a href="mailto:trentongreyoak@gmail.com">trentongreyoak@gmail.com</a></li>
+  <li>Beth Korth (2019-, Chair 2021-) – <a href="mailto:beth.j.korth@gmail.com">beth.j.korth@gmail.com</a></li>
+  <li>Mark LaCroix (2019-, Vice-chair 2024-) – <a href="mailto:mark@noblerobot.com">mark@noblerobot.com</a></li>
+  <li>Joanna May (2025-) – <a href="mailto:joannamadisonmay@gmail.com">joannamadisonmay@gmail.com</a></li>
+  <li>Erik Onarheim (2025-) – <a href="mailto:erik.onarheim@gmail.com">erik.onarheim@gmail.com</a></li>
+  <li>Andy Olson (2026-) – <a href="mailto:aarimous@gmail.com">aarimous@gmail.com</a></li>
 </ul>
 
 To review the full process by which members are elected, please see the [Nice Games Alliance Programming Committee / IGDATC Board: Terms and Elections](https://docs.google.com/document/d/1oFttRIit4bF55lbySJKh0uOc6W2oemJyteh3lKCw9g4) document.<br/>
@@ -43,6 +43,7 @@ In 2025, to better formalize its governance structure and independant operations
 
 <h3>Members Emeriti, 2019-</h3>
 <ul>
+  <li>Deanna Greyoak (2024-2026, Treasurer 2024-2026)</li>
   <li>El Berg-Maas (2019-2024, Secretary 2021-2024)</li>
   <li>Ryan Foss (2019-2021)</li>
   <li>Martin Grider (2019-2021, Chair 2019-2021)</li>
