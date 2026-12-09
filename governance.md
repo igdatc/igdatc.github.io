@@ -3,13 +3,14 @@ layout: page
 title: Governance
 ---
 
-<h2>2026 Elections</h2>
-* **[2026 Voting Ballot](https://forms.gle/HctEaxBT7sdd26RJ9)** (Open until April 8th, 2026)
-* [2026 Nomination Form](https://forms.gle/6ujMKXejG1iAKPHn7) (Closed March 12th, 2026)
+<h2>2027 Elections</h2>
+* 2027 Voting Ballot (TBD)
+* 2027 Nominee Statements (TBD)
+* [2027 Nomination Form](https://forms.gle/hsf1Pf6HvP4LDUMQA) (Closes January 13th, 2027)
 
 <hr/>
 
-The programming committee organizes events, coordinates volunteers, and manages the community’s online spaces. Every year, the community holds elections to fill roughly half of the committee seats.<br/>
+The Programming Committee organizes events, coordinates volunteers, and manages the community’s online spaces. Every year, the community holds elections to fill roughly half of the committee seats.<br/>
 
 <h2>Current Members</h2>
 <ul>
@@ -28,8 +29,13 @@ To review the full process by which members are elected, please see the [Nice Ga
 
 <h2>History</h2>
 
+<h2>2026 Elections</h2>
+* [2026 Voting Ballot](https://forms.gle/HctEaxBT7sdd26RJ9) (Closed April 8th, 2026)
+* [2026 Nominee Statements](https://docs.google.com/spreadsheets/d/19Yg8rnVLGvndm62Ho5T2LM6N0VOqHg06CeFfpwt80Hs/edit?gid=1042870508#gid=1042870508)
+* [2026 Nomination Form](https://forms.gle/6ujMKXejG1iAKPHn7) (Closed March 12th, 2026)
+
 <h3>2025 adoption as Programming Committee</h3>
-In 2025, to better formalize its governance structure and independant operations, the IGDATC board voted to become the Programing Committee of [Nice Games Alliance](https://nicegames.org), an independant 501(c)(3) nonprofit organization. It continues to function as the chapter board for the purposes of its relationship to IGDA.<br/>
+In 2025, to better formalize its governance structure and independent operations, the IGDATC board voted to become the Programing Committee of [Nice Games Alliance](https://nicegames.org), a 501(c)(3) nonprofit organization. It continues to function as the chapter board for the purposes of its relationship to IGDA.<br/>
 
 <h3>2025 Elections</h3>
 * [2025 Voting Ballot](https://forms.gle/8yfjCsY1WSKeFB3u5) (Closed March 13th, 2025)
