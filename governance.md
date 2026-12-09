@@ -6,7 +6,7 @@ title: Governance
 <h2>2027 Elections</h2>
 * 2027 Voting Ballot (TBD)
 * 2027 Nominee Statements (TBD)
-* [2027 Nomination Form](https://forms.gle/hsf1Pf6HvP4LDUMQA) (Closes January 13th, 2027)
+* **[2027 Nomination Form](https://forms.gle/hsf1Pf6HvP4LDUMQA) (Closes January 13th, 2027)**
 
 <hr/>
 
@@ -29,7 +29,7 @@ To review the full process by which members are elected, please see the [Nice Ga
 
 <h2>History</h2>
 
-<h2>2026 Elections</h2>
+<h3>2026 Elections</h3>
 * [2026 Voting Ballot](https://forms.gle/HctEaxBT7sdd26RJ9) (Closed April 8th, 2026)
 * [2026 Nominee Statements](https://docs.google.com/spreadsheets/d/19Yg8rnVLGvndm62Ho5T2LM6N0VOqHg06CeFfpwt80Hs/edit?gid=1042870508#gid=1042870508)
 * [2026 Nomination Form](https://forms.gle/6ujMKXejG1iAKPHn7) (Closed March 12th, 2026)
