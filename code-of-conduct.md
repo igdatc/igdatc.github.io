@@ -45,7 +45,7 @@ When addressing complaints of harassment and assault, our first priority is to e
 
 If you feel you are in imminent danger, please seek assistance from venue security and/or local authorities immediately. Additionally, after the immediate incident has passed, the [IGDA Harassment Resources page](https://igda.org/resourcelibrary/harassment/) offers suggested guidance on safety and self-care.
 
-## AI Policy
+## AI Policy [DRAFT]
 
 As a community we will extend the same respect to developers who utilize AI tools in their workflows as we do for users of any other tool. Discussions about the use and impact of Generative AI on our industry must still adhere to the expectations set forth in the Zero Tolerance of Harassment and Discrimination section of this Code of Conduct. Regardless of preference, members must treat one another with respect. Harassment, shaming, or retaliation will not be tolerated.
 

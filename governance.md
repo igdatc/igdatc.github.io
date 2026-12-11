@@ -31,7 +31,7 @@ To review the full process by which members are elected, please see the [Nice Ga
 
 <h3>2026 Elections</h3>
 * [2026 Voting Ballot](https://forms.gle/HctEaxBT7sdd26RJ9) (Closed April 8th, 2026)
-* [2026 Nominee Statements](https://docs.google.com/spreadsheets/d/19Yg8rnVLGvndm62Ho5T2LM6N0VOqHg06CeFfpwt80Hs/edit?gid=1042870508#gid=1042870508)
+* [2026 Nominee Statements](https://docs.google.com/spreadsheets/d/1E9xe2uyYuFeQYKmXsY7HP0I0mgV0moOAZqwwXs_mvCI/edit?gid=1440032073#gid=1440032073)
 * [2026 Nomination Form](https://forms.gle/6ujMKXejG1iAKPHn7) (Closed March 12th, 2026)
 
 <h3>2025 adoption as Programming Committee</h3>
